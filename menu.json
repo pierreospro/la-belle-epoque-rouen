@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-10T00:00:00Z",
+  "updated_at": "2026-12-10T17:27:17Z",
   "locale": "fr",
   "currency": "EUR",
   "footer_note": "Prix nets, service compris. Carte susceptible d'évoluer selon le marché. Allergènes : demandez-nous, nous adaptons les plats. Nous parlons français et anglais.",
@@ -129,6 +129,18 @@
           "price": 4.0,
           "price_note": null,
           "photo": null,
+          "tags": [],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "zz-test",
+          "name": "Test technique (à supprimer)",
+          "description": "Plat de vérification de la chaîne de publication.",
+          "price": 1.0,
+          "price_note": null,
+          "photo": "assets/menu/test-technique-175437.webp",
           "tags": [],
           "allergens": [],
           "available": true,
