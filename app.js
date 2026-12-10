@@ -9,7 +9,7 @@ const CONFIG = {
   name: "Chez Clara — La Belle Époque",
   email: "clara.lalouette@yahoo.com",
   phoneDisplay: "07 62 05 71 42",
-  phoneHref: "+330762057142",
+  phoneHref: "+33762057142",
   address: "18 Rue Des Charrettes, 76000 Rouen, France"
 };
 
