@@ -461,9 +461,19 @@ footer { border-top: 1px solid var(--line); padding: 48px 0 30px; color: var(--m
 }
 
 @media (max-width: 640px) {
-  .carte-tools { margin: 0 -20px 18px; padding: 10px 16px 8px; }
+  .carte-tools { margin: 0 -20px 18px; padding: 8px 16px 6px; }
   .carte-filters { gap: 8px; }
-  .carte-filters select, .carte-print { flex: 1 1 auto; justify-content: center; }
+  /* sur téléphone : loupe + champ sur une ligne, filtre et impression en icônes compactes */
+  .carte-search { flex: 1 1 100%; }
+  .carte-search input { padding: 9px 0; }
+  .carte-filters select { flex: 1 1 auto; padding: 9px 10px; font-size: 0.82rem; }
+  /* cibles tactiles : 40 px minimum, y compris pour les icônes */
+  .carte-print { padding: 0; width: 44px; min-height: 40px; justify-content: center; flex: 0 0 44px; }
+  .carte-print .print-label { display: none; }
+  .carte-print svg { width: 18px; height: 18px; }
+  .menu-tab { padding: 10px 14px; font-size: 0.76rem; min-height: 40px; }
+  .carte-filters select { min-height: 40px; }
+  .carte-count { margin-bottom: 16px; }
   .carte-grid, .menu-group-grid { grid-template-columns: 1fr; gap: 14px; }
   .dish { flex-direction: row; }
   .dish-ph { width: 116px; flex: 0 0 116px; aspect-ratio: 1 / 1; }
