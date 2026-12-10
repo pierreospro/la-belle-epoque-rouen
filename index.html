@@ -29,7 +29,8 @@
     </a>
     <nav class="nav" id="mainNav">
       <a href="#accueil">Accueil</a>
-      <a href="#carte">La maison</a>
+      <a href="#carte">La carte</a>
+      <a href="#maison">La maison</a>
       <a href="#horaires">Horaires</a>
       <a href="#evenements">Événements</a>
       <a href="#galerie">Galerie</a>
@@ -49,7 +50,7 @@
       <span id="statusText">Mise à jour du statut…</span>
     </span>
     <h1>Chez Clara<span class="h1-sub">La Belle Époque</span></h1>
-    <p>Café bar brasserie traditionnel au cœur de Rouen — 18 Rue des Charrettes. Plats d'antan, boissons chaudes et rafraîchissantes, terrasse, animaux bienvenus.</p>
+    <p>Café bar brasserie traditionnel au cœur de Rouen — 18 Rue des Charrettes. Petits déjeuners <strong>sucrés ou salés</strong> dès 7h30, plats d'antan, boissons chaudes et rafraîchissantes, terrasse, animaux bienvenus. <strong>English spoken.</strong></p>
     <div class="hero-actions">
       <a href="#reservation" class="btn primary">Réserver une table</a>
       <a href="#carte" class="btn ghost">Découvrir la maison</a>
@@ -57,19 +58,77 @@
   </div>
 </section>
 
+<section id="carte" class="carte-section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">À la carte</span>
+      <h2>Notre carte, plat par plat</h2>
+      <p>Tout ce que nous servons aujourd'hui, avec le détail et la photo quand nous en avons une. Prix nets, service compris.</p>
+    </div>
+
+    <div class="carte-tools">
+      <div class="carte-tabs" id="menuTabs" role="tablist" aria-label="Catégories de la carte"></div>
+      <div class="carte-filters">
+        <label class="carte-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+          <input type="search" id="menuSearch" placeholder="Chercher un plat, un ingrédient…" aria-label="Rechercher dans la carte" autocomplete="off">
+        </label>
+        <select id="menuDiet" aria-label="Filtrer par régime">
+          <option value="">Tous les plats</option>
+          <option value="végétarien">Végétarien</option>
+          <option value="vegan">Vegan</option>
+          <option value="sans alcool">Sans alcool</option>
+        </select>
+        <button type="button" class="btn carte-print" id="menuPrint" title="Imprimer toute la carte">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4v-6h16v6h-2"/><rect x="7" y="14" width="10" height="7"/></svg>
+          Imprimer
+        </button>
+      </div>
+    </div>
+
+    <p class="carte-count" id="menuCount" aria-live="polite"></p>
+    <div class="carte-grid" id="menuGrid"></div>
+    <p class="carte-empty" id="menuEmpty" hidden>Rien ne correspond à cette recherche. Essayez un autre mot, ou appelez-nous au <a href="tel:+33762057142">07 62 05 71 42</a>.</p>
+    <p class="carte-note" id="menuNote" hidden></p>
+    <p class="carte-foot" id="menuFooterNote" hidden></p>
+    <p class="carte-updated" id="menuUpdated" hidden></p>
+  </div>
+</section>
+
+<div id="dishModal" role="dialog" aria-modal="true" aria-labelledby="dishModalTitle" hidden>
+  <div class="dm-card">
+    <button type="button" class="dm-close" aria-label="Fermer la fiche du plat">×</button>
+    <div class="dm-media"></div>
+    <div class="dm-body">
+      <div class="dm-badges"></div>
+      <h3 id="dishModalTitle" class="dm-title"></h3>
+      <div class="dm-price-row"><span class="dm-price"></span><span class="dm-note"></span></div>
+      <p class="dm-desc"></p>
+      <p class="dm-sold" hidden>Épuisé aujourd'hui — revenez demain&nbsp;!</p>
+      <p class="dm-allergens" hidden></p>
+      <div class="dm-nav">
+        <button type="button" class="dm-nav-btn dm-prev" aria-label="Plat précédent">← Précédent</button>
+        <a class="btn primary dm-reserve" href="#reservation">Réserver une table</a>
+        <button type="button" class="dm-nav-btn dm-next" aria-label="Plat suivant">Suivant →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <section id="horaires">
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Nos horaires</span>
       <h2>Quand passer nous voir</h2>
-      <p>Ouvert tous les jours sauf le dimanche. Horaires affichés à jour, en direct.</p>
+      <p>Horaires affichés à jour, en direct. Le dimanche, la maison se repose — sauf pendant l'Armada.</p>
     </div>
+    <div class="armada-banner" id="armadaBanner" hidden></div>
     <div class="status-grid" id="statusGrid"></div>
-    <p class="carte-note">Ouvert du lundi au samedi. Le dimanche, la maison se repose.</p>
+    <p class="carte-note">Ouvert du lundi au samedi. <strong>Armada 2027 (17–27 juin) : 7h–19h tous les jours, service continu.</strong></p>
   </div>
 </section>
 
-<section id="carte" class="alt">
+<section id="maison" class="alt">
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Notre univers</span>
@@ -77,7 +136,7 @@
       <p>Cuisine traditionnelle et d'antan préparée maison, du petit déjeuner au dîner, avec une sélection de boissons chaudes, de vins et de cocktails.</p>
     </div>
     <div class="serv-grid" id="servicesGrid"></div>
-    <p class="carte-note"><strong>La carte du jour et les prix</strong> sont affichés en salle. Pour les connaître à l'avance, appelez-nous au <a href="tel:+33762057142">07 62 05 71 42</a>.</p>
+    <p class="carte-note"><strong>La carte et les prix</strong> sont à jour en ligne, plat par plat, avec les photos et les allergènes : <a href="#carte">voir la carte complète</a>. En salle, l'équipe vous conseille — en français comme en anglais.</p>
     <div class="pay-strip">
       <span>Espèces</span><span>Carte bancaire</span><span>Sans contact</span><span>Apple Pay</span>
       <span>MasterCard</span><span>VISA</span><span>Maestro</span><span>Ticket Restaurant®</span>
@@ -227,7 +286,12 @@
       <div class="info-card">
         <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
         <h4>Nous contacter par téléphone</h4>
-        <p><a href="tel:+33762057142">07 62 05 71 42</a></p>
+        <p><a href="tel:+337****7142">07 62 05 71 42</a></p>
+      </div>
+      <div class="info-card">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V4M4 4h11l-1.6 4L15 12H4"/><path d="M17.5 20.5h4M19.5 20.5v-4"/></svg></span>
+        <h4>Langues parlées</h4>
+        <p>Français et anglais.<br>English spoken on site — questions, commande et paiement en anglais.</p>
       </div>
       <div class="map-wrap">
         <iframe src="https://www.google.com/maps?q=18+Rue+des+Charrettes,+76000+Rouen&output=embed&hl=fr" title="Carte — 18 rue des Charrettes, 76000 Rouen" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
@@ -291,7 +355,8 @@
       <h5>Chez Clara</h5>
       <ul>
         <li><a href="#accueil">Accueil</a></li>
-        <li><a href="#carte">La maison</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#maison">La maison</a></li>
         <li><a href="#horaires">Horaires</a></li>
         <li><a href="#evenements">Événements</a></li>
         <li><a href="#galerie">Galerie</a></li>
@@ -352,10 +417,13 @@
   "email": "clara.lalouette@yahoo.com",
   "url": "https://la-belle-epoque-rouen.eatbu.com/?lang=fr",
   "servesCuisine": ["Cuisine traditionnelle française", "Brasserie", "Café bar"],
+  "knowsLanguage": ["fr", "en"],
+  "hasMenu": "https://pierreospro.github.io/la-belle-epoque-rouen/menu.json",
   "paymentAccepted": ["Cash", "Visa", "MasterCard", "Maestro", "Apple Pay", "Contactless", "Ticket Restaurant®"],
   "petsAllowed": true
 }
 </script>
+<script src="menu.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

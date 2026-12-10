@@ -14,6 +14,11 @@ const CONFIG = {
 };
 
 // 0 = dimanche … 6 = samedi. null = fermé. Créneaux en minutes depuis minuit.
+/* Période Armada 2027 (17 → 27 juin 2027) : la maison ouvre 7h–19h tous les jours,
+   sans coupure, service continu du matin au soir. Ces dates sont vérifiées auprès de
+   l'organisateur (armada.org). Hors période, HOURS ci-dessous s'applique. */
+const ARMADA = { from: "2027-06-17", to: "2027-06-27", open: 420, close: 1140 };
+
 const HOURS = [
   { day: "Dimanche", slots: [] },
   { day: "Lundi",    slots: [[450, 1020]] },  // 07:30–17:00
@@ -32,23 +37,32 @@ const I = {
   bag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7zM9 7V5a3 3 0 0 1 6 0v2"/></svg>',
   paw: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><ellipse cx="8" cy="9" rx="1.6" ry="2.2"/><ellipse cx="12" cy="6.6" rx="1.6" ry="2.4"/><ellipse cx="16" cy="9" rx="1.6" ry="2.2"/><path d="M12 12c3 0 5 2 5 4.2 0 1.6-1.3 2.6-2.8 2.4-1-.1-1.7-.6-2.2-.6s-1.2.5-2.2.6C6.3 18.8 5 17.8 5 16.2 5 14 7 12 12 12z"/></svg>',
   wifi: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 9a15 15 0 0 1 19 0M5.5 12.5a10 10 0 0 1 13 0M8.5 16a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1.2" fill="currentColor" stroke="none"/></svg>',
-  sparkle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3zM18 16l.9 2.1L21 19l-2.1.9L18 22l-.9-2.1L15 19l2.1-.9L18 16z"/></svg>'
+  sparkle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3zM18 16l.9 2.1L21 19l-2.1.9L18 22l-.9-2.1L15 19l2.1-.9L18 16z"/></svg>',
+  flag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V4M4 4h11l-1.6 4L15 12H4"/><path d="M17.5 20.5h4M19.5 20.5v-4"/></svg>'
 };
 
 const SERVICES = [
-  { ic: I.cup,     title: "Petit-déjeuner",     text: "Dès 7h30 en semaine, viennoiseries et boissons chaudes." },
+  { ic: I.cup,     title: "Petit-déjeuner",     text: "Dès 7h30 en semaine. Deux formules au choix : sucrée (viennoiseries, confiture maison) ou salée (œufs, jambon, fromage)." },
   { ic: I.wine,    title: "Bar",                text: "Sélection de vins, cocktails et boissons rafraîchissantes." },
   { ic: I.plate,   title: "Brasserie",          text: "Cuisine traditionnelle et d'antan, faite maison." },
   { ic: I.glass,   title: "Événements privés",  text: "Anniversaires, repas à thème, réceptions de mariage." },
   { ic: I.bag,     title: "Vente à emporter",   text: "Commandez, venez chercher, repartez avec vos restes." },
   { ic: I.paw,     title: "Animaux bienvenus",  text: "Votre chien est le bienvenu, en salle comme en terrasse." },
   { ic: I.wifi,    title: "Wi-Fi gratuit",      text: "Connexion offerte pendant votre pause." },
-  { ic: I.sparkle, title: "Privatisation",      text: "L'établissement se privatise pour vos événements." }
+  { ic: I.sparkle, title: "Privatisation",      text: "L'établissement se privatise pour vos événements." },
+  { ic: I.flag,    title: "On parle anglais",   text: "English spoken — our team welcomes you and takes your order in English, at the table." }
 ];
 
 /* Événements tels que publiés sur le site actuel. À remplacer par le programme réel :
    ajouter { title, tag, text, img, link } pour un nouvel événement. */
 const EVENTS = [
+  {
+    tag: "17 – 27 juin 2027",
+    title: "L'Armada à Rouen : 7h–19h, service continu",
+    text: "Pendant toute l'Armada, la maison ne ferme plus : ouverture tous les jours de 7h à 19h, sans coupure. Petits déjeuners dès l'aube, déjeuner, goûter et dîner en continu. Carte spéciale Armada : formules rapides et assiettes à partager.",
+    img: "assets/img/hero.jpg",
+    link: "#carte"
+  },
   {
     tag: "Tous les jours",
     title: "Happy hour",
@@ -99,47 +113,89 @@ const hhmm = (min) => pad(Math.floor(min / 60)) + ":" + pad(min % 60);
 
 function todayIndex() { return new Date().getDay(); }
 
-function renderHours() {
-  const today = todayIndex();
+/* Une seule source de vérité pour « quels sont les horaires de ce jour » :
+   la période Armada écrase la semaine normale, partout (statut, cartes,
+   créneaux de réservation). */
+function ymd(d) {
+  return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+}
 
-  // Cartes : on met aujourd'hui en avant, puis les 6 autres jours dans l'ordre.
+function isArmada(date) {
+  const k = ymd(date);
+  return k >= ARMADA.from && k <= ARMADA.to;
+}
+
+function slotsFor(date) {
+  return isArmada(date) ? [[ARMADA.open, ARMADA.close]] : HOURS[date.getDay()].slots;
+}
+
+function renderHours() {
+  // Sept cartes à partir d'aujourd'hui : en période Armada, chaque jour affiche
+  // 7h–19h en continu ; hors période, on retombe sur la semaine type.
   const grid = $("#statusGrid");
+  if (!grid) return;
+  const now = new Date();
   grid.innerHTML = "";
-  HOURS.forEach((h, i) => {
+  for (let d = 0; d < 7; d++) {
+    const date = new Date(now.getFullYear(), now.getMonth(), now.getDate() + d);
+    const slots = slotsFor(date);
     const card = document.createElement("div");
-    card.className = "status-card" + (i === today ? " today" : "");
-    const label = h.slots.length
-      ? h.slots.map((s) => "<b>" + hhmm(s[0]) + "</b> – <b>" + hhmm(s[1]) + "</b>").join(" et ")
+    card.className = "status-card" + (d === 0 ? " today" : "");
+    const label = slots.length
+      ? slots.map((s) => "<b>" + hhmm(s[0]) + "</b> – <b>" + hhmm(s[1]) + "</b>").join(" et ")
       : "<span style='color:var(--terracotta);font-weight:700'>Fermé</span>";
-    card.innerHTML = "<div class='day'>" + h.day + "</div><div class='hours'>" + label + "</div>";
+    const dayLabel = d === 0 ? "Aujourd'hui" : d === 1 ? "Demain"
+      : date.toLocaleDateString("fr-FR", { weekday: "long" });
+    const armada = isArmada(date) ? "<span class='armada-tag'>Armada</span>" : "";
+    card.innerHTML = "<div class='day'>" + dayLabel + armada + "</div><div class='hours'>" + label + "</div>";
     grid.appendChild(card);
-  });
+  }
+  renderArmadaBanner();
+}
+
+/* Bandeau d'information : visible seulement pendant l'Armada. */
+function renderArmadaBanner() {
+  const box = $("#armadaBanner");
+  if (!box) return;
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const from = new Date(ARMADA.from + "T00:00:00");
+  const to = new Date(ARMADA.to + "T23:59:59");
+  const active = isArmada(today);
+  if (!active) { box.hidden = true; return; }
+  box.hidden = false;
+  box.innerHTML = "<strong>Armada 2027 — du 17 au 27 juin</strong> : nous sommes ouverts " +
+    "<b>tous les jours de 7h à 19h</b>, en <b>service continu</b> du matin au soir. " +
+    "Pas de coupure : petit-déjeuner, déjeuner, goûter et dîner sans interruption.";
+  void from; void to;
 }
 
 /* Statut « ouvert / fermé » calculé à la minute, mis à jour chaque minute. */
 function renderStatus() {
   const now = new Date();
-  const day = now.getDay();
   const mins = now.getHours() * 60 + now.getMinutes();
   const chip = $("#statusChip");
   const text = $("#statusText");
-  const h = HOURS[day];
-  const open = h.slots.some((s) => mins >= s[0] && mins < s[1]);
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const slots = slotsFor(today);
+  const open = slots.some((s) => mins >= s[0] && mins < s[1]);
+  const armada = isArmada(today);
 
   if (open) {
-    const closing = h.slots.find((s) => mins >= s[0] && mins < s[1])[1];
+    const closing = slots.find((s) => mins >= s[0] && mins < s[1])[1];
     chip.className = "status-chip open";
-    text.textContent = "Ouvert — fermeture à " + hhmm(closing);
+    text.textContent = "Ouvert — " + (armada ? "service continu, fermeture à " : "fermeture à ") + hhmm(closing);
     return;
   }
 
-  // Prochaine ouverture : aujourd'hui si un créneau reste à venir, sinon jours suivants.
+  // Prochaine ouverture : on avance jour par jour, en tenant compte de la période Armada.
   for (let d = 0; d < 8; d++) {
-    const idx = (day + d) % 7;
-    const slots = HOURS[idx].slots;
-    const next = slots.find((s) => d > 0 || s[0] > mins);
+    const date = new Date(today.getFullYear(), today.getMonth(), today.getDate() + d);
+    const next = slotsFor(date).find((s) => d > 0 || s[0] > mins);
     if (next) {
-      const label = d === 0 ? "aujourd'hui" : (d === 1 ? "demain" : HOURS[idx].day.toLowerCase());
+      const label = d === 0 ? "aujourd'hui"
+        : d === 1 ? "demain"
+        : date.toLocaleDateString("fr-FR", { weekday: "long" });
       chip.className = "status-chip closed";
       text.textContent = "Fermé — réouverture " + label + " à " + hhmm(next[0]);
       return;
@@ -213,9 +269,12 @@ function closeLightbox() {
 
 const state = { people: "2", service: "Déjeuner", date: "", time: "" };
 
-  function fillTimeSlots(dayIndex) {
+function fillTimeSlots(dateLike) {
+  // Accepte un index de jour (0–6) ou une Date ; la période Armada prime.
   const sel = $("#resTime");
-  const slots = HOURS[dayIndex].slots;
+  const slots = (dateLike instanceof Date)
+    ? slotsFor(dateLike)
+    : HOURS[dateLike].slots;
   sel.innerHTML = "";
   if (!slots.length) {
     sel.innerHTML = "<option disabled selected>Fermé ce jour-là</option>";
@@ -404,7 +463,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   $("#resDate").addEventListener("change", () => {
     state.date = $("#resDate").value;
-    fillTimeSlots(new Date(state.date).getDay());
+    fillTimeSlots(new Date(state.date + "T12:00:00"));
   });
 
   // "Afficher tout" / "Afficher moins" de la galerie
