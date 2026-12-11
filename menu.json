@@ -1,0 +1,833 @@
+{
+  "schema_version": 3,
+  "updated_at": "2026-12-11T23:25:52Z",
+  "locale": "fr",
+  "currency": "EUR",
+  "footer_note": "Prix nets, service compris. Carte susceptible d'évoluer selon le marché. Allergènes : demandez-nous, nous adaptons les plats. Nous parlons français et anglais.",
+  "sections": [
+    {
+      "id": "petit-dejeuner",
+      "title": "Petit-déjeuner",
+      "subtitle": "Dès 7h30, du lundi au samedi",
+      "note": "Deux formules, deux humeurs : sucré ou salé.",
+      "items": [
+        {
+          "id": "pd-1",
+          "name": "Formule petit-déjeuner sucré",
+          "description": "Café ou thé, jus d'orange pressé, tartines de pain de campagne beurre-confiture maison, croissant pur beurre, yaourt fermier au miel de Normandie.",
+          "price": 9.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [
+            "gluten",
+            "lait"
+          ],
+          "available": true,
+          "highlight": "Le classique"
+        },
+        {
+          "id": "pd-2",
+          "name": "Formule petit-déjeuner salé",
+          "description": "Café ou thé, œufs brouillés à la ciboulette, jambon blanc, fromage de Normandie, salade verte, tartines grillées.",
+          "price": 11.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "sucré ou salé"
+          ],
+          "allergens": [
+            "gluten",
+            "lait",
+            "œufs"
+          ],
+          "available": true,
+          "highlight": "Pour les gros appétits"
+        },
+        {
+          "id": "pd-3",
+          "name": "Tartines beurre-confiture maison",
+          "description": "Deux tranches de pain de campagne grillées, beurre demi-sel, confiture maison du moment.",
+          "price": 4.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "lait"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pd-4",
+          "name": "Croissant pur beurre",
+          "description": "Cuit le matin même par notre boulanger.",
+          "price": 2.2,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "lait"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pd-5",
+          "name": "Œufs brouillés à la ciboulette",
+          "description": "Trois œufs fermiers, ciboulette fraîche, tartine grillée.",
+          "price": 6.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "œufs",
+            "gluten"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pd-6",
+          "name": "Pain perdu, caramel beurre salé",
+          "description": "Brioche rassise, caramel maison, une pointe de crème fraîche.",
+          "price": 7.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "lait",
+            "œufs"
+          ],
+          "available": false,
+          "highlight": "La gourmandise du matin"
+        },
+        {
+          "id": "pd-7",
+          "name": "Yaourt fermier, miel de Normandie",
+          "description": "Yaourt nature entier, miel de nos ruches normandes, amandes torréfiées.",
+          "price": 4.2,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "lait",
+            "fruits à coque"
+          ],
+          "available": false,
+          "highlight": null
+        },
+        {
+          "id": "pd-8",
+          "name": "Jus d'orange pressé minute",
+          "description": "Pressé à la commande, 25 cl.",
+          "price": 4.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        }
+      ]
+    },
+    {
+      "id": "brunch",
+      "title": "Brunch du samedi",
+      "subtitle": "Samedi de 10h30 à 15h",
+      "note": "Sucré et salé sur la même table. Boissons chaudes à volonté sur présentation de la formule.",
+      "items": [
+        {
+          "id": "br-1",
+          "name": "Brunch complet de la Belle Époque",
+          "description": "Buffet sucré-salé : viennoiseries, œufs, charcuteries, fromages, salades, fruits frais, boissons chaudes à volonté.",
+          "price": 22.0,
+          "price_note": null,
+          "photo": "assets/menu/brunch.webp",
+          "tags": [
+            "sucré et salé"
+          ],
+          "allergens": [
+            "gluten",
+            "lait",
+            "œufs",
+            "moutarde"
+          ],
+          "available": true,
+          "highlight": "Réservation conseillée"
+        },
+        {
+          "id": "br-2",
+          "name": "Brunch végétarien",
+          "description": "Version sans viande : œufs, fromages, légumes rôtis, houmous, fruits, boissons chaudes à volonté.",
+          "price": 19.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "végétarien"
+          ],
+          "allergens": [
+            "gluten",
+            "lait",
+            "œufs",
+            "sésame"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "br-3",
+          "name": "Brunch enfant (moins de 12 ans)",
+          "description": "Mini-viennoiseries, œuf à la coque, jus de fruits, chocolat chaud.",
+          "price": 12.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "lait",
+            "œufs"
+          ],
+          "available": false,
+          "highlight": null
+        }
+      ]
+    },
+    {
+      "id": "entrees",
+      "title": "Entrées",
+      "subtitle": "Servi dès 11h30",
+      "note": null,
+      "items": [
+        {
+          "id": "en-1",
+          "name": "Soupe à l'oignon gratinée",
+          "description": "Oignons confits, bouillon maison, croûton, comté gratiné.",
+          "price": 7.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "lait"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "en-2",
+          "name": "Œuf mayonnaise",
+          "description": "Œuf fermier, mayonnaise montée à l'huile de tournesol, salade croquante.",
+          "price": 6.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "œufs",
+            "moutarde"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "en-3",
+          "name": "Croque-monsieur de la maison",
+          "description": "Pain de mie à la mie épaisse, jambon blanc, béchamel, comté, salade.",
+          "price": 9.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "lait",
+            "moutarde"
+          ],
+          "available": true,
+          "highlight": "Le plus commandé"
+        },
+        {
+          "id": "en-4",
+          "name": "Poireaux vinaigrette",
+          "description": "Poireaux tièdes, vinaigrette à la moutarde à l'ancienne, œuf dur.",
+          "price": 7.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "végétarien"
+          ],
+          "allergens": [
+            "œufs",
+            "moutarde",
+            "sulfites"
+          ],
+          "available": false,
+          "highlight": null
+        },
+        {
+          "id": "en-5",
+          "name": "Camembert rôti au miel",
+          "description": "Camembert de Normandie rôti, miel, thym, tartines grillées.",
+          "price": 8.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "végétarien"
+          ],
+          "allergens": [
+            "lait",
+            "gluten"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "en-6",
+          "name": "Terrine de campagne",
+          "description": "Terrine maison, cornichons, pain grillé, salade.",
+          "price": 7.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "sulfites"
+          ],
+          "available": false,
+          "highlight": null
+        }
+      ]
+    },
+    {
+      "id": "plats",
+      "title": "Plats",
+      "subtitle": "Cuisine traditionnelle, faite maison",
+      "note": "Les plats changent au fil du marché. Le plat du jour est affiché en salle et ici.",
+      "items": [
+        {
+          "id": "pl-1",
+          "name": "Plat du jour",
+          "description": "Selon le marché et l'humeur de la cuisine. Demandez-nous, il change chaque jour.",
+          "price": 14.5,
+          "price_note": null,
+          "photo": "assets/menu/plat-du-jour.webp",
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": "Change tous les jours"
+        },
+        {
+          "id": "pl-2",
+          "name": "Bœuf bourguignon",
+          "description": "Mijoté sept heures, carottes, lardons, pommes vapeur.",
+          "price": 17.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [
+            "sulfites"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pl-3",
+          "name": "Assiette de saison",
+          "description": "Légumes rôtis du moment, céréales, œuf mollet, herbes fraîches.",
+          "price": 16.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "végétarien",
+            "de saison"
+          ],
+          "allergens": [
+            "œufs",
+            "sésame"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pl-4",
+          "name": "Poulet fermier rôti, purée maison",
+          "description": "Demi-poulet rôti au thym, purée de pommes de terre ratte, jus corsé.",
+          "price": 16.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "lait"
+          ],
+          "available": false,
+          "highlight": null
+        },
+        {
+          "id": "pl-5",
+          "name": "Andouillette de Rouen, sauce moutarde",
+          "description": "Grillée, sauce moutarde à l'ancienne, frites maison.",
+          "price": 18.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "moutarde",
+            "sulfites"
+          ],
+          "available": true,
+          "highlight": "Spécialité normande"
+        },
+        {
+          "id": "pl-6",
+          "name": "Filet de cabillaud, beurre blanc",
+          "description": "Cabillaud rôti, beurre blanc, légumes de saison.",
+          "price": 18.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "poisson",
+            "lait",
+            "sulfites"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pl-7",
+          "name": "Burger de la Belle Époque",
+          "description": "Pain brioché, steak haché 150 g, comté, oignons confits, frites maison.",
+          "price": 16.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "lait",
+            "œufs",
+            "moutarde"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pl-8",
+          "name": "Salade César",
+          "description": "Laitue romaine, poulet grillé, parmesan, croûtons, sauce César maison.",
+          "price": 14.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "lait",
+            "œufs",
+            "poisson",
+            "moutarde"
+          ],
+          "available": false,
+          "highlight": null
+        },
+        {
+          "id": "pl-9",
+          "name": "Hachis parmentier",
+          "description": "Bœuf braisé, purée gratinée au comté.",
+          "price": 15.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "lait",
+            "sulfites"
+          ],
+          "available": false,
+          "highlight": null
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "subtitle": "Faits maison tous les jours",
+      "note": null,
+      "items": [
+        {
+          "id": "de-1",
+          "name": "Tarte aux pommes normande",
+          "description": "Pommes caramélisées, pâte sablée, crème fraîche d'Isigny.",
+          "price": 6.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [
+            "gluten",
+            "lait",
+            "œufs"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "de-2",
+          "name": "Moelleux au chocolat, cœur coulant",
+          "description": "Chocolat noir 70 %, cœur coulant, glace vanille.",
+          "price": 6.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [
+            "gluten",
+            "lait",
+            "œufs"
+          ],
+          "available": true,
+          "highlight": "À partager (ou pas)"
+        },
+        {
+          "id": "de-3",
+          "name": "Crème brûlée à la vanille",
+          "description": "Vanille de Madagascar, cassonade caramélisée à la minute.",
+          "price": 6.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "lait",
+            "œufs"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "de-4",
+          "name": "Île flottante",
+          "description": "Blancs en neige, crème anglaise, caramel filé.",
+          "price": 6.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "lait",
+            "œufs"
+          ],
+          "available": false,
+          "highlight": null
+        },
+        {
+          "id": "de-5",
+          "name": "Salade de fruits de saison",
+          "description": "Fruits frais découpés, sirop léger à la menthe.",
+          "price": 6.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "vegan"
+          ],
+          "allergens": [],
+          "available": false,
+          "highlight": null
+        },
+        {
+          "id": "de-6",
+          "name": "Café gourmand",
+          "description": "Expresso et trois mignardises maison.",
+          "price": 7.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "lait",
+            "œufs"
+          ],
+          "available": true,
+          "highlight": null
+        }
+      ]
+    },
+    {
+      "id": "cafes-thes",
+      "title": "Cafés & thés",
+      "subtitle": "Torréfaction française",
+      "note": null,
+      "items": [
+        {
+          "id": "ch-1",
+          "name": "Expresso",
+          "description": "Café de spécialité, torréfaction française.",
+          "price": 2.2,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ch-2",
+          "name": "Café crème",
+          "description": "Expresso allongé, mousse de lait.",
+          "price": 2.8,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "lait"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ch-3",
+          "name": "Chocolat chaud maison",
+          "description": "Chocolat noir fondu, lait entier, chantilly.",
+          "price": 4.2,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "lait"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ch-4",
+          "name": "Thé ou infusion",
+          "description": "Sélection de thés et d'infusions, servis en théière.",
+          "price": 3.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ch-5",
+          "name": "Café au lait, supplément chantilly",
+          "description": "Expresso, lait chaud, chantilly maison.",
+          "price": 3.2,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "lait"
+          ],
+          "available": true,
+          "highlight": null
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "title": "Bar & happy hour",
+      "subtitle": "Happy hour du lundi au vendredi, 15h–18h",
+      "note": "Pendant le happy hour, les cocktails maison et les pressions sont à prix réduit.",
+      "items": [
+        {
+          "id": "ba-1",
+          "name": "Cocktail maison",
+          "description": "Recette du moment, préparée au shaker par notre barman.",
+          "price": 8.5,
+          "price_note": null,
+          "photo": "assets/menu/cocktail-maison.webp",
+          "tags": [],
+          "allergens": [],
+          "available": true,
+          "highlight": "5,50 € en happy hour"
+        },
+        {
+          "id": "ba-2",
+          "name": "Spritz",
+          "description": "Apérol, prosecco, eau pétillante, orange.",
+          "price": 8.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "sulfites"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ba-3",
+          "name": "Kir normand",
+          "description": "Cidre brut et crème de cassis.",
+          "price": 6.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "sulfites"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ba-4",
+          "name": "Bière pression",
+          "description": "25 cl de blonde locale.",
+          "price": 4.0,
+          "price_note": "50 cl : 6,50 €",
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ba-5",
+          "name": "Verre de vin",
+          "description": "Rouge, blanc ou rosé, sélection de notre caviste.",
+          "price": 5.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "sulfites"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ba-6",
+          "name": "Cidre brut normand",
+          "description": "Bolée 25 cl, producteur du Pays de Caux.",
+          "price": 4.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "sulfites"
+          ],
+          "available": false,
+          "highlight": null
+        },
+        {
+          "id": "ba-7",
+          "name": "Citronnade maison",
+          "description": "Citrons pressés, menthe fraîche, eau pétillante.",
+          "price": 4.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "sans alcool"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ba-8",
+          "name": "Eau minérale",
+          "description": "Plate ou pétillante, 50 cl.",
+          "price": 2.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        }
+      ]
+    },
+    {
+      "id": "armada",
+      "title": "Carte Armada 2027",
+      "subtitle": "Du 17 au 27 juin 2027 — ouvert 7h–19h, tous les jours, service continu",
+      "note": "Pendant l'Armada, la maison ne ferme pas de la journée : petits déjeuners dès 7h, déjeuner, goûter et dîner en continu jusqu'à 19h. Service rapide pour les équipages et les visiteurs des quais.",
+      "items": [
+        {
+          "id": "ar-1",
+          "name": "Formule Armada (entrée + plat + dessert)",
+          "description": "Au choix sur la carte du jour, servie en continu de 11h30 à 19h.",
+          "price": 18.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [],
+          "available": true,
+          "highlight": "Service continu"
+        },
+        {
+          "id": "ar-2",
+          "name": "Petit-déjeuner Armada",
+          "description": "Dès 7h : boisson chaude, jus d'orange, tartines beurre-confiture ou œufs brouillés.",
+          "price": 9.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "sucré ou salé"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ar-3",
+          "name": "Sandwich du quai",
+          "description": "Pain de campagne, jambon de pays ou fromage, crudités. Emportable.",
+          "price": 7.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "lait",
+            "moutarde"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ar-4",
+          "name": "Assiette de l'équipage",
+          "description": "Charcuterie, fromages normands, pain, cornichons. À partager.",
+          "price": 14.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "lait",
+            "sulfites"
+          ],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ar-5",
+          "name": "Glace ou café gourmand",
+          "description": "Pour la pause de l'après-midi, servie jusqu'à 19h.",
+          "price": 6.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [],
+          "allergens": [
+            "gluten",
+            "lait",
+            "œufs"
+          ],
+          "available": true,
+          "highlight": null
+        }
+      ]
+    }
+  ]
+}
