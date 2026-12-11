@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-11T23:25:52Z",
+  "updated_at": "2026-12-11T23:31:03Z",
   "locale": "fr",
   "currency": "EUR",
   "footer_note": "Prix nets, service compris. Carte susceptible d'évoluer selon le marché. Allergènes : demandez-nous, nous adaptons les plats. Nous parlons français et anglais.",
@@ -319,7 +319,7 @@
             "fait maison"
           ],
           "allergens": [],
-          "available": true,
+          "available": false,
           "highlight": "Change tous les jours"
         },
         {
