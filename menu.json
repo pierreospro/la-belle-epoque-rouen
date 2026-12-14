@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-11T23:32:23Z",
+  "updated_at": "2026-12-14T22:07:46Z",
   "locale": "fr",
   "currency": "EUR",
   "footer_note": "Prix nets, service compris. Carte susceptible d'évoluer selon le marché. Allergènes : demandez-nous, nous adaptons les plats. Nous parlons français et anglais.",
@@ -158,7 +158,7 @@
             "œufs",
             "moutarde"
           ],
-          "available": true,
+          "available": false,
           "highlight": "Réservation conseillée"
         },
         {
@@ -177,7 +177,7 @@
             "œufs",
             "sésame"
           ],
-          "available": true,
+          "available": false,
           "highlight": null
         },
         {
