@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-14T22:07:46Z",
+  "updated_at": "2026-12-14T22:09:47Z",
   "locale": "fr",
   "currency": "EUR",
   "footer_note": "Prix nets, service compris. Carte susceptible d'évoluer selon le marché. Allergènes : demandez-nous, nous adaptons les plats. Nous parlons français et anglais.",
@@ -52,7 +52,7 @@
           "description": "Deux tranches de pain de campagne grillées, beurre demi-sel, confiture maison du moment.",
           "price": 4.5,
           "price_note": null,
-          "photo": null,
+          "photo": "assets/menu/tartines-beurre-confiture-maison-ad6b85.webp",
           "tags": [],
           "allergens": [
             "gluten",
