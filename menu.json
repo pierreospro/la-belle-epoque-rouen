@@ -1,64 +1,481 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-18T22:03:59Z",
+  "updated_at": "2026-12-20T22:47:06Z",
   "locale": "fr",
   "currency": "EUR",
-  "footer_note": "Prix nets, service compris. Carte susceptible d'évoluer selon le marché. Allergènes : demandez-nous, nous adaptons les plats. Nous parlons français et anglais.",
+  "footer_note": "Cuisine maison · Produits frais · Service continu. Prix nets en euros, service compris.",
   "sections": [
     {
       "id": "petit-dejeuner",
       "title": "Petit-déjeuner",
-      "subtitle": "Dès 7h30, du lundi au samedi",
-      "note": "Deux formules, deux humeurs : sucré ou salé.",
-      "items": []
-    },
-    {
-      "id": "brunch",
-      "title": "Brunch du samedi",
-      "subtitle": "Samedi de 10h30 à 15h",
-      "note": "Sucré et salé sur la même table. Boissons chaudes à volonté sur présentation de la formule.",
-      "items": []
-    },
-    {
-      "id": "entrees",
-      "title": "Entrées",
-      "subtitle": "Servi dès 11h30",
+      "subtitle": null,
       "note": null,
-      "items": []
+      "items": [
+        {
+          "id": "pd-1",
+          "name": "Œufs au plat (3)",
+          "description": "Trois œufs, servis à la poêle.",
+          "price": 5.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pd-2",
+          "name": "Omelette jambon & fromage",
+          "description": "",
+          "price": 11.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pd-3",
+          "name": "Baguette, beurre & confiture",
+          "description": "",
+          "price": 4.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pd-4",
+          "name": "Pancake",
+          "description": "",
+          "price": 6.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pd-5",
+          "name": "Egg & Bacon Muffin",
+          "description": "",
+          "price": 9.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pd-6",
+          "name": "Croque-Monsieur",
+          "description": "",
+          "price": 10.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pd-7",
+          "name": "Croque-Madame",
+          "description": "",
+          "price": 11.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "pd-8",
+          "name": "Quiche du jour",
+          "description": "",
+          "price": 11.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        }
+      ]
     },
     {
-      "id": "plats",
-      "title": "Plats",
-      "subtitle": "Cuisine traditionnelle, faite maison",
-      "note": "Les plats changent au fil du marché. Le plat du jour est affiché en salle et ici.",
-      "items": []
-    },
-    {
-      "id": "desserts",
-      "title": "Desserts",
-      "subtitle": "Faits maison tous les jours",
+      "id": "formules-petit-dej",
+      "title": "Formules petit-déjeuner",
+      "subtitle": null,
       "note": null,
-      "items": []
+      "items": [
+        {
+          "id": "fm-1",
+          "name": "Formule Douceur",
+          "description": "Viennoiserie du jour ou gâteau du jour + café, café allongé, petit chocolat ou thé English Breakfast.",
+          "price": 5.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "fm-2",
+          "name": "Formule Petit-déjeuner",
+          "description": "Pain, beurre & confiture + jus d'orange + café, café allongé, petit chocolat ou thé English Breakfast.",
+          "price": 7.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "fm-3",
+          "name": "Formule Egg & Bacon Muffin",
+          "description": "Egg & Bacon Muffin + jus d'orange + café, café allongé, petit chocolat ou thé English Breakfast.",
+          "price": 12.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "fm-4",
+          "name": "Petit-déjeuner Anglais",
+          "description": "Œufs au plat + beans + saucisse + bacon + jus d'orange + café, café allongé, petit chocolat ou thé English Breakfast.",
+          "price": 14.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "fm-5",
+          "name": "Formule Croque",
+          "description": "Croque-Monsieur ou Croque-Madame + jus d'orange + café, café allongé, petit chocolat ou thé English Breakfast.",
+          "price": 13.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        }
+      ]
     },
     {
-      "id": "cafes-thes",
-      "title": "Cafés & thés",
-      "subtitle": "Torréfaction française",
-      "note": null,
-      "items": []
+      "id": "formules-plats",
+      "title": "Formules & plats gourmands",
+      "subtitle": null,
+      "note": "Servi de 11h à 18h. Le bon goût du fait maison.",
+      "items": [
+        {
+          "id": "go-1",
+          "name": "Plat du jour, café compris",
+          "description": "Le plat du jour du chef, précédé ou suivi d'un café expresso ou allongé.",
+          "price": 13.0,
+          "price_note": "à confirmer",
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "go-2",
+          "name": "Entrée seule ou dessert seul",
+          "description": "En complément du plat du jour.",
+          "price": 5.5,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "go-3",
+          "name": "Entrée + plat",
+          "description": "",
+          "price": 17.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "go-4",
+          "name": "Plat + dessert",
+          "description": "",
+          "price": 17.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "go-5",
+          "name": "Entrée + plat + boisson",
+          "description": "Boisson au choix : Jupiler pression, verre de vin blanc, rouge, rosé ou soft.",
+          "price": 20.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "go-6",
+          "name": "Plat + dessert + boisson",
+          "description": "Boisson au choix : Jupiler pression, verre de vin blanc, rouge, rosé ou soft.",
+          "price": 20.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "go-7",
+          "name": "Menu complet",
+          "description": "Entrée, plat et dessert.",
+          "price": 21.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "go-8",
+          "name": "Croque-Monsieur",
+          "description": "Servi avec salade et pommes de terre.",
+          "price": 13.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "go-9",
+          "name": "Croque-Madame",
+          "description": "Servi avec salade et pommes de terre.",
+          "price": 13.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "go-10",
+          "name": "Quiche du jour",
+          "description": "Servie avec salade et pommes de terre.",
+          "price": 13.0,
+          "price_note": null,
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        }
+      ]
     },
     {
-      "id": "bar",
-      "title": "Bar & happy hour",
-      "subtitle": "Happy hour du lundi au vendredi, 15h–18h",
-      "note": "Pendant le happy hour, les cocktails maison et les pressions sont à prix réduit.",
-      "items": []
+      "id": "franc-tireur",
+      "title": "Gamme Franc-Tireur",
+      "subtitle": null,
+      "note": "Distillerie normande, servie en 4 cl.",
+      "items": [
+        {
+          "id": "ft-1",
+          "name": "Rhum Le Normand",
+          "description": "Gamme Franc-Tireur, distillerie normande.",
+          "price": 8.0,
+          "price_note": "les 4 cl",
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ft-2",
+          "name": "Gin' Verny",
+          "description": "Gamme Franc-Tireur, distillerie normande.",
+          "price": 8.0,
+          "price_note": "les 4 cl",
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ft-3",
+          "name": "Pur malt Le Tourbé",
+          "description": "Gamme Franc-Tireur, distillerie normande.",
+          "price": 8.0,
+          "price_note": "les 4 cl",
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ft-4",
+          "name": "Gin Normandie Dry",
+          "description": "Gamme Franc-Tireur, distillerie normande.",
+          "price": 8.0,
+          "price_note": "les 4 cl",
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ft-5",
+          "name": "Whisky Le Combattant",
+          "description": "Gamme Franc-Tireur, distillerie normande.",
+          "price": 8.0,
+          "price_note": "les 4 cl",
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ft-6",
+          "name": "Les Origines Arrangées",
+          "description": "Gamme Franc-Tireur, distillerie normande.",
+          "price": 8.0,
+          "price_note": "les 4 cl",
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ft-7",
+          "name": "Rhum Arrangé Banane",
+          "description": "Gamme Franc-Tireur, distillerie normande.",
+          "price": 8.0,
+          "price_note": "les 4 cl",
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        },
+        {
+          "id": "ft-8",
+          "name": "Gin Douglas",
+          "description": "Gamme Franc-Tireur, distillerie normande.",
+          "price": 8.0,
+          "price_note": "les 4 cl",
+          "photo": null,
+          "tags": [
+            "fait maison"
+          ],
+          "allergens": [],
+          "available": true,
+          "highlight": null
+        }
+      ]
     },
     {
-      "id": "armada",
+      "id": "carte-armada",
       "title": "Carte Armada 2027",
-      "subtitle": "Du 17 au 27 juin 2027 — ouvert 7h–19h, tous les jours, service continu",
-      "note": "Pendant l'Armada, la maison ne ferme pas de la journée : petits déjeuners dès 7h, déjeuner, goûter et dîner en continu jusqu'à 19h. Service rapide pour les équipages et les visiteurs des quais.",
+      "subtitle": null,
+      "note": "Carte spéciale pendant l'Armada, 17–27 juin.",
       "items": []
     }
   ]
