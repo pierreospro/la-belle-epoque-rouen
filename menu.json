@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-20T22:49:52Z",
+  "updated_at": "2026-12-22T14:23:07Z",
   "locale": "fr",
   "currency": "EUR",
   "footer_note": "Cuisine maison · Produits frais · Service continu. Prix nets en euros, service compris.",
@@ -56,7 +56,7 @@
           "photo": null,
           "tags": [],
           "allergens": [],
-          "available": true,
+          "available": false,
           "highlight": null
         },
         {
