@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-30T07:23:52Z",
+  "events": [
+    {
+      "id": "galette-des-rois-daisy-belle",
+      "title_fr": "Galette des rois avec Daisy Belle",
+      "title_en": "Galette des rois with Daisy Belle",
+      "date": "2027-01-08",
+      "end_date": null,
+      "start_time": "18:30",
+      "text_fr": "Daisy Belle s'installe dans la salle : guitare, contrebasse et banjo, swing manouche et chansons françaises. On partage la galette, on tire les fèves, on reste. Réservation conseillée — la salle est petite.",
+      "text_en": "Daisy Belle set up in the room: guitar, double bass and banjo, gypsy swing and French songs. We share the galette, we draw the charms, we stay. Booking recommended — the room is small.",
+      "visible": true,
+      "sort_order": 1,
+      "img": "assets/img/galette-daisy-belle.webp",
+      "img_pos": "top",
+      "link": "tel:+33762057142",
+      "cta_fr": "Réserver au 07 62 05 71 42",
+      "cta_en": "Book on 07 62 05 71 42",
+      "band": null
+    },
+    {
+      "id": "armada-rouen-2027",
+      "title_fr": "L'Armada à Rouen : 6h30 → minuit, service continu",
+      "title_en": "The Armada in Rouen: 6:30 → midnight, continuous service",
+      "date": "2027-06-17",
+      "end_date": "2027-06-27",
+      "start_time": null,
+      "text_fr": "Pendant toute l'Armada, la maison ne ferme plus : ouverture tous les jours de 6h30 à minuit, sans coupure. Petits déjeuners dès l'aube, déjeuner, goûter et dîner en continu. Carte spéciale Armada : formules rapides et assiettes à partager.",
+      "text_en": "Throughout the Armada the house never closes: open every day from 6:30 to midnight, with no break. Breakfast from dawn, lunch, afternoon tea and dinner without interruption. Special Armada menu: quick set menus and sharing plates.",
+      "visible": true,
+      "sort_order": 2,
+      "img": "assets/img/hero.jpg",
+      "img_pos": null,
+      "link": "#carte",
+      "cta_fr": null,
+      "cta_en": null,
+      "band": null
+    }
+  ]
+}
